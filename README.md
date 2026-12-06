@@ -1,6 +1,8 @@
 Workspacer
 ==========
 
+*Moved to https://github.com/blinxen/blinools*
+
 Workspacer is a workspace manager for the terminal.
 It was inspired by [telescope-project.nvim](https://github.com/nvim-telescope/telescope-project.nvim)
 but without the requirement on a specific terminal editor.
